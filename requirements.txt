@@ -1,0 +1,14 @@
+yfinance
+pandas
+panel
+bokeh
+plotly
+requests
+numpy
+scipy
+matplotlib
+aiohttp
+urllib3
+ipywidgets
+jupyter_bokeh
+jupyterlab
